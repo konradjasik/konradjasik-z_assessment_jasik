@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Materialbestand'
+define service ZUI_MATERIALSTOCK_JASIK {
+  expose ZR_MATERIALSTOCK_JASIK as MaterialStock;
+}
